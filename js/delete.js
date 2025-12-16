@@ -53,7 +53,7 @@ function handleDeleteClick(userId) {
 
   // Hiển thị confirm dialog
   const message = `
-        Bạn có chắc chắn muốn xóa user này?<br><br>
+        Are you sure you want to delete this user?<br><br>
         <strong>ID:</strong> ${user.id}<br>
         <strong>Name:</strong> ${user.name}<br>
         <strong>Email:</strong> ${user.email}
@@ -79,7 +79,7 @@ async function performDelete(userId) {
     removeUserFromTable(userId);
 
     // Thông báo thành công
-    alert("Xóa user thành công!");
+    alert("Remove user successfully!");
   }
 }
 

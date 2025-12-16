@@ -113,7 +113,7 @@ function updateUserInTable(userId, userData) {
     row.style.background = "";
   }, 2000);
 
-  console.log(`✏️ Đã cập nhật user #${userId} trong table`);
+  console.log(`✏️ Update user #${userId} in the table`);
 }
 
 /**
@@ -136,7 +136,7 @@ function removeUserFromTable(userId) {
     const currentCount = tbody.querySelectorAll("tr").length;
     updateUserCount(currentCount);
 
-    console.log(`🗑️ Đã xóa user #${userId} khỏi table`);
+    console.log(`🗑️ Deleted user #${userId} from the table.`);
   }, 300);
 }
 
@@ -161,7 +161,7 @@ function addUserToTable(user) {
   const currentCount = tbody.querySelectorAll("tr").length;
   updateUserCount(currentCount);
 
-  console.log("➕ Đã thêm user mới vào table");
+  console.log("➕ New user added to the table.");
 }
 
 /**
@@ -170,5 +170,5 @@ function addUserToTable(user) {
  */
 function updateUserCount(count) {
   const userCount = document.getElementById(DOM_IDS.USER_COUNT);
-  userCount.textContent = `Tổng số users: ${count}`;
+  userCount.textContent = `Total users: ${count}`;
 }

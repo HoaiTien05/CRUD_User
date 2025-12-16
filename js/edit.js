@@ -47,6 +47,6 @@ async function handleEditSubmit(formData) {
     closeModal();
 
     // Thông báo thành công
-    alert("Cập nhật user thành công!");
+    alert("Update user successfully!");
   }
 }

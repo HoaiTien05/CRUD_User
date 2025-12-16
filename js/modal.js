@@ -12,7 +12,7 @@ function openModal() {
   const submitBtn = modal.querySelector('button[type="submit"]');
 
   // Cập nhật title và button text
-  modalTitle.textContent = "Thêm User Mới";
+  modalTitle.textContent = "Add New User";
   submitBtn.textContent = "Submit";
 
   modal.classList.add("active");
@@ -33,7 +33,7 @@ function openModalForEdit(user) {
   const submitBtn = modal.querySelector('button[type="submit"]');
 
   // Cập nhật title và button text
-  modalTitle.textContent = `Chỉnh Sửa User: ${user.name}`;
+  modalTitle.textContent = `Update User: ${user.name}`;
   submitBtn.textContent = "Update";
 
   // Điền dữ liệu vào form

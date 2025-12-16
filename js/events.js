@@ -8,7 +8,7 @@
 async function handleSubmit(e) {
   e.preventDefault();
 
-  console.log("📝 Đang xử lý submit form...");
+  console.log("📝 Processing form submission…");
 
   // Get data from the form
   const formData = {
@@ -38,7 +38,7 @@ async function handleSubmit(e) {
     if (newUser) {
       addUserToTable(newUser);
       closeModal();
-      alert("Thêm user thành công!");
+      alert("Add new user successfully!");
     }
   }
 }
@@ -76,32 +76,4 @@ function setupEventListeners() {
   console.log("🎯 Event listeners đã được setup");
 }
 
-/**
- * Setup tất cả event listeners
- */
-function setupEventListeners() {
-  // Button Add User
-  document.getElementById(DOM_IDS.BTN_ADD).addEventListener("click", openModal);
 
-  // Button Cancel
-  document
-    .getElementById(DOM_IDS.BTN_CANCEL)
-    .addEventListener("click", closeModal);
-
-  // Form Submit
-  document
-    .getElementById(DOM_IDS.FORM)
-    .addEventListener("submit", handleSubmit);
-
-  // Clear error khi user bắt đầu nhập
-  FORM_FIELDS.forEach((field) => {
-    document.getElementById(`input${field}`).addEventListener("input", () => {
-      clearError(field);
-    });
-  });
-
-  // Setup modal close on outside click
-  setupModalCloseOnOutsideClick();
-
-  console.log("🎯 Event listeners đã được setup");
-}
